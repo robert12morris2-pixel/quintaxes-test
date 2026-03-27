@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Quintaxes Test</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;color:#1f1f1f;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:32px 20px 64px}
+.hero,.panel{background:#fff;border-radius:18px;padding:32px;box-shadow:0 2px 10px rgba(0,0,0,.08);margin-bottom:24px}
+h1{margin:0 0 10px;font-size:2.4rem}
+.subtitle{font-size:1.1rem;color:#555;max-width:850px}
+.cta-row{margin-top:22px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:bold;border:1px solid #ccc;color:#111;background:#fff}
+.btn.primary{background:#111;color:#fff;border-color:#111}
+h2{margin-top:0;margin-bottom:12px;font-size:1.6rem}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.axis-card{border:1px solid #ddd;border-radius:14px;overflow:hidden;background:#fafafa}
+.axis-head{padding:14px 16px;font-weight:bold;background:#f0f0f0;border-bottom:1px solid #ddd}
+.axis-body{padding:16px}
+.value-row{display:flex;align-items:center;justify-content:space-between;font-weight:bold;margin-bottom:10px;gap:12px}
+.bar{height:16px;width:100%;border-radius:999px;overflow:hidden;display:flex;box-shadow:inset 0 0 0 1px rgba(0,0,0,.12);margin-bottom:12px}
+.seg-left,.seg-right{height:100%}
+.small{color:#555;font-size:.96rem}
+.how-list{margin:0;padding-left:20px}
+.footer{color:#666;font-size:.95rem;text-align:center;margin-top:8px}
+@media (max-width:800px){.grid{grid-template-columns:1fr}.hero,.panel{padding:24px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<section class="hero">
+<h1>The Quintaxes Test</h1>
+<div class="subtitle">A 75-question political values test built around five major axes instead of the same recycled left-right nonsense people keep pretending explains everything. It measures your views across economics, civil liberty, culture, diplomacy, and corporate power.</div>
+<div class="cta-row">
+<a class="btn primary" href="ideology_quiz_single_file_icons_refined.html">Take the Test</a>
+<a class="btn" href="#values">See the 10 Values</a>
+</div>
+</section>
+
+<section class="panel">
+<h2>What this test measures</h2>
+<p>The Quintaxes Test measures five independent political axes. Each axis has two opposing values, for a total of ten values overall. Instead of pretending every person can be reduced to one tidy label, it tries to show how your beliefs pull in different directions at the same time. Humans love being inconsistent. This test just has the decency to admit it.</p>
+<ul class="how-list">
+<li>You answer 75 questions using a five-point scale from Strongly Agree to Strongly Disagree.</li>
+<li>Each answer affects one of five axes.</li>
+<li>Your final result shows how strongly you lean toward each side of every axis.</li>
+</ul>
+</section>
+
+<section class="panel" id="values">
+<h2>The 10 Values</h2>
+<div class="grid">
+<div class="axis-card">
+<div class="axis-head">Economic Axis</div>
+<div class="axis-body">
+<div class="value-row"><span>Redistribute</span><span>Market</span></div>
+<div class="bar"><div class="seg-left" style="width:50%;background:red"></div><div class="seg-right" style="width:50%;background:green"></div></div>
+<div class="small"><strong>Redistribute</strong> favors taxation, public services, labor protections, and reducing inequality.<br><strong>Market</strong> favors private enterprise, competition, lower regulation, and market-driven outcomes.</div>
+</div>
+</div>
+
+<div class="axis-card">
+<div class="axis-head">Civil Axis</div>
+<div class="axis-body">
+<div class="value-row"><span>Liberty</span><span>Authority</span></div>
+<div class="bar"><div class="seg-left" style="width:50%;background:yellow"></div><div class="seg-right" style="width:50%;background:#4b007d"></div></div>
+<div class="small"><strong>Liberty</strong> favors free expression, civil rights, privacy, and limits on state power.<br><strong>Authority</strong> favors order, security, enforcement, censorship tolerance, and stronger state control.</div>
+</div>
+</div>
+
+<div class="axis-card">
+<div class="axis-head">Social Axis</div>
+<div class="axis-body">
+<div class="value-row"><span>Progress</span><span>Tradition</span></div>
+<div class="bar"><div class="seg-left" style="width:50%;background:#d100ff"></div><div class="seg-right" style="width:50%;background:yellowgreen"></div></div>
+<div class="small"><strong>Progress</strong> favors social change, evolving norms, pluralism, and new cultural values.<br><strong>Tradition</strong> favors inherited norms, religious and family stability, and caution toward rapid change.</div>
+</div>
+</div>
+
+<div class="axis-card">
+<div class="axis-head">Diplomatic Axis</div>
+<div class="axis-body">
+<div class="value-row"><span>Global</span><span>Nation</span></div>
+<div class="bar"><div class="seg-left" style="width:50%;background:blue"></div><div class="seg-right" style="width:50%;background:orange"></div></div>
+<div class="small"><strong>Global</strong> favors cooperation, internationalism, multiculturalism, and shared obligations across borders.<br><strong>Nation</strong> favors sovereignty, national identity, border control, and prioritizing one’s own country first.</div>
+</div>
+</div>
+
+<div class="axis-card" style="grid-column:1 / -1;">
+<div class="axis-head">Corporate Axis</div>
+<div class="axis-body">
+<div class="value-row"><span>Anti-Corporate</span><span>Pro-Corporate</span></div>
+<div class="bar"><div class="seg-left" style="width:50%;background:orangered"></div><div class="seg-right" style="width:50%;background:teal"></div></div>
+<div class="small"><strong>Anti-Corporate</strong> favors antitrust, limits on lobbying, skepticism of concentrated private power, and strong checks on big firms.<br><strong>Pro-Corporate</strong> favors large-scale enterprise, lighter regulation, corporate efficiency, and business-led innovation.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="panel">
+<h2>Why five axes?</h2>
+<p>Because one-axis politics is intellectually lazy. Someone can support free markets and still hate giant corporations. Someone can be culturally traditional and still libertarian on civil issues. Someone can favor a strong nation-state without wanting economic isolation. Reality is messy. The Quintaxes Test is built for that mess.</p>
+</section>
+
+<div class="footer">The Quintaxes Test</div>
+</div>
+</body>
+</html>
